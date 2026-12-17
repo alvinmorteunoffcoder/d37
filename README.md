@@ -46,4 +46,4 @@ Downloading large public Google Drive folders in a browser splits archives into 
 - **Free Trial**: Full-speed 7-day trial with all Pro features unlocked begins automatically on first launch.
 - **Single-Device Product Keys**: Each key binds securely to one Windows PC.
 - **Official Website & Plans**: [thepunch.in](https://thepunch.in)
-- **Support & Feedback**: [alvinmorteunoff@gmail.com](mailto:alvinmorteunoff@gmail.com)
+- **Support & Feedback**: [support@thepunch.in](mailto:support@thepunch.in)
